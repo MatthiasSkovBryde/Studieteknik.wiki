@@ -1,8 +1,8 @@
 # Studieteknik
 
-### Målpind :[Se målpind](https://github.com/MatthiasSkovBryde/Studieteknik/wiki/M%C3%A5lpin)
+### Målpind : [Se målpind](https://github.com/MatthiasSkovBryde/Studieteknik/wiki/M%C3%A5lpin)
 
-### [Mark Down](https://www.markdowntutorial.com/)
+### Mark Down : [Turtorial](https://www.markdowntutorial.com/)
 
 * [Bold & Italics](https://user-images.githubusercontent.com/31203252/184594155-61cf80e3-6bf3-4d09-9f0f-8a70060f0335.png)
 * [Headers](https://user-images.githubusercontent.com/31203252/184594558-9bc8450e-d158-473c-bb15-e6ff588b59d1.png)
