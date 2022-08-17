@@ -17,4 +17,6 @@
 
 ### Softwareudviklingsmodeller
 
-* hej
+* 1: Jeg ville sige at her skal vi bruge vandfaldsmodellen, da der kun er en udvikler.
+* 2: Her vil jeg bruge agile, da det er et stører projekt og man er sikre på at ens chefer er helt med omkring hvad spillet skal indeholde.
+* 3: Her ville jeg bruge vandfaldsmodellen. Grunden er at man ikke inkludrer kunden.
